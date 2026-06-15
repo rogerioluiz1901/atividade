@@ -1,0 +1,6 @@
+{
+  "name": "projeto-tarefas",
+  "version": "1.0.0",
+  "description": "Sistema de Gerenciamento de Tarefas com Módulos e Geradores",
+  "main": "index.js"
+}
